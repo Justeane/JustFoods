@@ -6,14 +6,12 @@ import { useRouter, useLocalSearchParams } from "expo-router";
 import { Picker } from "@react-native-picker/picker"; // ✅ import Picker
 
 const brands = [
-  "Samsung",
-  "LG",
-  "Whirlpool",
-  "Panasonic",
-  "Philips",
-  "Electrolux",
-  "Bosch",
-  "Sharp",
+  "HOTDOG",
+  "LUMPIA",
+  "LONGGANISA",
+  "CHORIZO",
+  "SKINLESS",
+  "HAM",
 ];
 
 const Create = () => {
@@ -44,7 +42,7 @@ const Create = () => {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.safe}>
-        <Text style={styles.title}>APPLIANCES</Text>
+        <Text style={styles.title}>FROZEN FOODS</Text>
 
         {/* ✅ Appliance Input */}
         <TextInput
@@ -57,7 +55,7 @@ const Create = () => {
 
         {/* ✅ Brand Picker (under the input) */}
         <View style={styles.pickerWrapper}>
-          <Text style={styles.label}>Select Brand</Text>
+          <Text style={styles.label}>Select Foods</Text>
           <Picker
             selectedValue={brand}
             onValueChange={(itemValue) => setBrand(itemValue)}
@@ -72,7 +70,7 @@ const Create = () => {
 
         {/* Add Button */}
         <Pressable onPress={handleSubmit} style={styles.button}>
-          <Text style={styles.buttonText}>Add New Appliance</Text>
+          <Text style={styles.buttonText}>Add New Foods</Text>
         </Pressable>
       </View>
     </SafeAreaView>
@@ -82,7 +80,7 @@ const Create = () => {
 export default Create;
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#0F0F1C" },
+  container: { flex: 1, backgroundColor: "#a5e00eff" },
   safe: { flex: 1, alignItems: "center", justifyContent: "center", padding: 20 },
   title: { fontSize: 28, fontWeight: "bold", color: "white", marginBottom: 40, textAlign: "center" },
   input: {

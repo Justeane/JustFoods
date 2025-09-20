@@ -66,14 +66,14 @@ export default function Home() {
       end={{ x: 0, y: 1 }}
       style={styles.container}
     >
-      <Text style={styles.title}>APPLISMART</Text>
+      <Text style={styles.title}>JustFoods</Text>
 
       <Pressable
         style={styles.link}
         onPress={() => requireAuth("/goals")}
         accessibilityRole="button"
       >
-        <Text style={styles.linkText}> My Appliances</Text>
+        <Text style={styles.linkText}> My Foodiessss</Text>
       </Pressable>
 
       <Pressable
@@ -81,7 +81,7 @@ export default function Home() {
         onPress={() => requireAuth("/goals/create")}
         accessibilityRole="button"
       >
-        <Text style={styles.linkText}>Add New Appliances</Text>
+        <Text style={styles.linkText}>Select Foodies</Text>
       </Pressable>
 
       {!user && (

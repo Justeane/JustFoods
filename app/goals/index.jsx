@@ -1,4 +1,3 @@
-// 📂 app/goals/index.jsx
 import { View, Text, StyleSheet, FlatList, Pressable, Alert, Platform } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useEffect } from "react";
@@ -38,15 +37,24 @@ const Goals = () => {
     }
   };
 
+  const handleBack = () => {
+    router.back();
+  };
+
   return (
     <LinearGradient
-      colors={["rgba(23, 18, 19, 1)", "rgba(83, 50, 88, 1)", "rgba(48, 56, 49, 1)"]}
+      colors={["rgba(51, 51, 50, 1)", "rgba(13, 128, 170, 1)", "rgba(3, 50, 9, 1)"]}
       start={{ x: 0, y: 0 }}
       end={{ x: 0, y: 1 }}
       style={styles.container}
     >
       <SafeAreaView style={styles.safe}>
-        <Text style={styles.title}>Your Appliances</Text>
+        {/* Back Button */}
+        <Pressable style={styles.backButton} onPress={handleBack}>
+          <Text style={styles.buttonText}>Back</Text>
+        </Pressable>
+
+        <Text style={styles.title}>Your Frozen Foods</Text>
 
         <FlatList
           data={goals}
@@ -67,7 +75,7 @@ const Goals = () => {
               </View>
             </View>
           )}
-          ListEmptyComponent={<Text style={styles.empty}>No appliances found.</Text>}
+          ListEmptyComponent={<Text style={styles.empty}>No foods found.</Text>}
         />
       </SafeAreaView>
     </LinearGradient>
@@ -95,7 +103,7 @@ const styles = StyleSheet.create({
     marginBottom: 30,
   },
   goalItem: {
-    backgroundColor: "rgba(0,0,0,0.45)",
+    backgroundColor: "rgba(240, 18, 18, 0.45)",
     padding: 16,
     borderRadius: 12,
     marginBottom: 16,
@@ -139,5 +147,14 @@ const styles = StyleSheet.create({
     color: "white",
     marginTop: 40,
     fontSize: 16,
+  },
+  // Back Button Styles
+  backButton: {
+    paddingVertical: 10,
+    paddingHorizontal: 20,
+    backgroundColor: "rgba(0, 0, 0, 0.6)",
+    borderRadius: 6,
+    marginBottom: 20,
+    alignSelf: "flex-start",
   },
 });

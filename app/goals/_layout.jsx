@@ -40,7 +40,7 @@ export default function GoalsLayout() {
         <Tabs.Screen
           name="index"
           options={{
-            title: "Your Appliances",
+            title: "Your Foodies",
             tabBarIcon: ({ color, size }) => (
               <Ionicons name="home" size={size} color={color} />
             ),
@@ -51,7 +51,7 @@ export default function GoalsLayout() {
         <Tabs.Screen
           name="create"
           options={{
-            title: "Add Appliances",
+            title: "Add Foodies",
             tabBarIcon: ({ color, size }) => (
               <Ionicons name="add-circle" size={size} color={color} />
             ),
@@ -62,7 +62,7 @@ export default function GoalsLayout() {
         <Tabs.Screen
           name="updategoals"
           options={{
-            title: "Update Appliances",
+            title: "Update Foodies",
             tabBarIcon: ({ color, size }) => (
               <Ionicons name="create" size={size} color={color} />
             ),

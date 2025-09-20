@@ -16,9 +16,9 @@ const UpdateGoals = () => {
     return (
       <View style={styles.container}>
         <SafeAreaView style={styles.safe}>
-          <Text style={styles.title}>Update Appliances</Text>
+          <Text style={styles.title}>Update Foods</Text>
           <Text style={styles.warning}>
-            Please click Edit in your inserted Appliances.
+            Please click Edit in your inserted Foods.
           </Text>
         </SafeAreaView>
       </View>
@@ -37,11 +37,11 @@ const UpdateGoals = () => {
   return (
     <View style={styles.container}>
       <SafeAreaView style={styles.safe}>
-        <Text style={styles.title}>Update Appliances</Text>
+        <Text style={styles.title}>Update Foods</Text>
 
         <TextInput
           style={styles.input}
-          placeholder="Appliances Name"
+          placeholder="Foods Name"
           placeholderTextColor="#aaa"
           value={name}
           onChangeText={setName}
@@ -49,7 +49,7 @@ const UpdateGoals = () => {
 
         <TextInput
           style={styles.input}
-          placeholder="Quantity"
+          placeholder="Price"
           placeholderTextColor="#aaa"
           value={progress}
           onChangeText={setProgress}
@@ -69,14 +69,14 @@ export default UpdateGoals;
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#1B1C2A", // ✅ same dark navy/charcoal as your Create screen
+    backgroundColor: "#0817dfff", // ✅ same dark navy/charcoal as your Create screen
   },
   safe: {
     flex: 1,
     alignItems: "center",
     justifyContent: "center",
     padding: 20,
-  },
+  },  
   title: {
     fontSize: 28,
     fontWeight: "bold",

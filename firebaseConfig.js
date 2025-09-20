@@ -7,12 +7,12 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyBG-jXXn5K6q6Qe4N5ouBzsHMGInUe1D-8",
-  authDomain: "applismart-fe26c.firebaseapp.com",
-  projectId: "applismart-fe26c",
-  storageBucket: "applismart-fe26c.firebasestorage.app",
-  messagingSenderId: "435059535380",
-  appId: "1:435059535380:web:99f3ee19aea438b53fc101"
+  apiKey: "AIzaSyAzj0jKirafePOEP2bsUSPSgROApkfKFdk",
+  authDomain: "justfoods-f2f9d.firebaseapp.com",
+  projectId: "justfoods-f2f9d",
+  storageBucket: "justfoods-f2f9d.firebasestorage.app",
+  messagingSenderId: "376478340567",
+  appId: "1:376478340567:web:98d6f435e98fe9e04f6792"
   
 };
 
